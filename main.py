@@ -1,13 +1,13 @@
 """Pitch a Game in One Line -- entry for make.fun bounty
 u-shino-pitch-a-game-in-one-line-a0014c57.
 
-Writes one game pitch (105 characters) to /output/entry.txt.
+Writes one game pitch (107 characters) to /output/entry.txt.
 Deterministic: stdlib only, no clock, no randomness, no network.
 """
 
 import os
 
-PITCH = "The Weatherman Lies: lie about the forecast live on air, and whatever you say becomes tomorrow's weather."
+PITCH = "Piano Ghost: tune a haunted concert hall's piano, where every wrong note summons the composer who wrote it."
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = "/output/entry.txt"
